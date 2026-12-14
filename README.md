@@ -43,4 +43,4 @@ Segueix aquests passos per poder jugar a la teva màquina:
 
 * **Tots:** fitxer principal "main"
 * **Pau:** menú i comprovar quin jugador ha guanyat 
-* * **Aina:** inicialitzar i mostrar el taulell, realitzar els moviments i actualizar-ho en pantalla
+* **Aina:** inicialitzar i mostrar el taulell, realitzar els moviments i actualizar-ho en pantalla
