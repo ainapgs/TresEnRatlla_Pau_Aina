@@ -23,15 +23,11 @@ Segueix aquests passos per poder jugar a la teva màquina:
    git clone https://github.com
    ```
 
-2. **Accedeix a la carpeta del projecte:**
+2. **Accedeix a la carpeta del projecte i juga al joc:**
    ```bash
    cd nom-del-repositori
    ```
 
-3. **Executa el joc:**
-   ```bash
-  [C++ amb Visual Studio Code]
-   ```
 
 ## 🕹️ Com es juga
 
