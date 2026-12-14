@@ -35,3 +35,12 @@ Segueix aquests passos per poder jugar a la teva màquina:
 2. Cada jugador, en el seu torn, tria el número de la casella on vol col·locar la seva marca (`X` o `O`).
 3. El primer jugador que aconsegueixi alinear tres de les seves marques de manera horitzontal, vertical o diagonal guanya la partida.
 4. Si s'omplen totes les caselles sense cap guanyador, la partida es considera un empat.
+
+## 📊 Esquema del disseny descendent
+<img width="756" height="396" alt="image" src="https://github.com/user-attachments/assets/30e1ddd0-fdf3-43e5-9467-72ee7bf5b2e7" />
+
+## 👥 Repartiment de tasques
+
+* **Tots:** fitxer principal "main"
+* **Pau:** menú i comprovar quin jugador ha guanyat 
+* * **Aina:** inicialitzar i mostrar el taulell, realitzar els moviments i actualizar-ho en pantalla
