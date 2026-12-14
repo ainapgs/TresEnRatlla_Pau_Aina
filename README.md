@@ -30,7 +30,7 @@ Segueix aquests passos per poder jugar a la teva màquina:
 
 3. **Executa el joc:**
    ```bash
-   [Introdueix aquí el comandament per executar-lo, ex: python main.py o node index.js]
+  a C++ amb Visual Studio Code
    ```
 
 ## 🕹️ Com es juga
