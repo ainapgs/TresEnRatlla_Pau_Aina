@@ -30,7 +30,7 @@ Segueix aquests passos per poder jugar a la teva màquina:
 
 3. **Executa el joc:**
    ```bash
-  C++ amb Visual Studio Code
+  [C++ amb Visual Studio Code]
    ```
 
 ## 🕹️ Com es juga
